@@ -126,11 +126,6 @@ for epoch in range(num_epochs):
           f"Val: Loss={val_loss:.4f}, Top-1={val_top1*100:.2f}%, Top-5={val_top5*100:.2f}%, "
           f"LR={scheduler.get_last_lr()[0]:.6f}")
     scheduler.step()
-    
-    break
-    
-    # if i == 1:
-    #     break
 
     # early stopping check
     if early_stopper.step(val_loss, m):

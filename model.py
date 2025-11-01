@@ -33,7 +33,7 @@ class AlexNet(nn.Module):
         self.avgpool = nn.AdaptiveAvgPool2d((1, 1))
         self.fc = nn.Linear(256, self.num_classes)
         
-        print(f"Number of parameters: {self.get_num_params()}")
+        print(f"Number of parameters: {self.get_num_params():,}")
         
     def get_num_params(self):
         return sum(p.numel() for p in self.parameters())
